@@ -1,0 +1,7 @@
+# Smart Trim for DaVinci Resolve
+#
+# No Python packages are required — the script uses only the standard library
+# and DaVinci Resolve's built-in scripting API.
+#
+# External dependency (install separately):
+#   brew install ffmpeg
